@@ -39,3 +39,43 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# logs
+*.log
+
+# temporary files
+*.tmp
+*.temp
+
+# backup files
+*.bak
+*.backup
+
+# local env overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# package manager caches
+.pnpm-store
+yarn-error.log
+
+# turbo cache
+.turbo
+
+# eslint
+.eslintcache
+
+Profile.pdf
